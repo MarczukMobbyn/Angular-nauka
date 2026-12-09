@@ -1,0 +1,35 @@
+{
+  "name": "Adam Kowalski",
+  "email": "adam.kowalski@example.com",
+  "jobTitle": "Java Developer",
+  "phone": "500100101",
+  "imageUrl": "https://i.pravatar.cc/150?img=11"
+}
+{
+  "name": "Piotr Nowak",
+  "email": "piotr.nowak@example.com",
+  "jobTitle": "Frontend Developer",
+  "phone": "500100102",
+  "imageUrl": "https://i.pravatar.cc/150?img=12"
+}
+{
+  "name": "Tomasz Wiśniewski",
+  "email": "tomasz.wisniewski@example.com",
+  "jobTitle": "Software Tester",
+  "phone": "500100103",
+  "imageUrl": "https://i.pravatar.cc/150?img=13"
+}
+{
+  "name": "Michał Wójcik",
+  "email": "michal.wojcik@example.com",
+  "jobTitle": "DevOps Engineer",
+  "phone": "500100104",
+  "imageUrl": "https://i.pravatar.cc/150?img=14"
+}
+{
+  "name": "Jakub Kamiński",
+  "email": "jakub.kaminski@example.com",
+  "jobTitle": "Project Manager",
+  "phone": "500100105",
+  "imageUrl": "https://i.pravatar.cc/150?img=15"
+}

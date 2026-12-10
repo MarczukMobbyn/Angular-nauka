@@ -1,4 +1,4 @@
-package test.java.com.MarczukMobbyn.employeemanager;
+package com.MarczukMobbyn.employeemanager;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
